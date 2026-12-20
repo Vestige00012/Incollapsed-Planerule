@@ -1,0 +1,4 @@
+CHATGPT.md
+CLAUDE.md
+DEEPSEEK.md
+GEMINI.md

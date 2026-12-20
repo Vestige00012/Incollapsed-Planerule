@@ -1,0 +1,12 @@
+### 市值万亿美元的公司发行的大体量个人操作系统 vs 由芬兰小作坊养殖的咕咕嘎嘎你们知道吗 ###
+* text=auto
+
+### 降价 ###
+*.md diff=markdown
+*.md linguist-detectable=true
+*.md linguist-documentation=false
+
+### Yet Another Markup Language ###
+*.yaml diff=yaml
+*.yaml linguist-detectable=true
+*.yaml linguist-documentation=false
