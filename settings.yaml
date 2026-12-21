@@ -1,0 +1,84 @@
+# General structured setting data
+# 结构化设定数据
+
+general:
+  name: Incollapsed Planerule
+  # The name of the Narrate
+  root: Fieldstring-Planetree Theory
+  # The basic theory
+  stage: Falsity Plane
+  # The world
+  start: The Forestsdel United College
+  # The starting point
+  # ...or the end
+
+world:
+  theory:
+    name:
+      common: Fieldstring-Planetree Theory
+      alias: Luo-Id'Ann Theory
+    author:
+      - proposer: Luo
+      - revisionist:
+        - Idzelat Ad.
+        - Annro Et.
+    description:
+      concept:
+        - string
+        - tree
+  name:
+    common: Falsity
+    alias: Blasphemy
+  planet:
+    rotation period: 24h 1m 4s
+    orbital period: 377d 11h 45m 26s
+    average density: 6 g/cm³
+    average surface temperature: 288 K
+    average gravity acceleration: 10.0 m/s²
+  geography:
+    - name: Asfirieur
+      location: west
+      place:
+      - Juan Mainland
+      - Denisty
+      - Arks
+      - Peach Blossom
+      - Horizon City
+    - name: Elasia
+      location: east
+      place:
+      - North Elasia:
+        - North Elasia Mainland
+        - Izumo
+        - Green Orchid
+        - Elasia.Is
+      - South Elasia:
+        - South Elasia Mainland
+        - Yett
+    - name: Soviet
+      location: north
+      place:
+      - Soviet Mainland
+      - Xoops archipelago
+    - name: Atlantics
+      location: middle
+      place:
+      - Atlantics Mainland
+      - New Oldland
+      - Lifelong the World Hall
+    - name: Esoingen
+      location: opposite
+      place:
+      - Esoingen Mainland
+      - Esoingen Ocean
+      - Antarctic Minorland
+  faction:
+    - name: Tech
+      force: The League of Nations
+    - name: Hex
+      force: The Cultyrs Magic Federation
+    - name: XOR
+      force:
+      - The Soviet Union
+      - The General Church
+      - The Trade Alliance
