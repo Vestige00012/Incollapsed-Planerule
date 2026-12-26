@@ -4,7 +4,7 @@
 
 可能是最接近世界真实的理论。
 
-在芙希缇位面中，最早由[洛](../../character/Deity/洛)提出该理论，并在其后由[伊德泽拉](../../character/Deity/Idzelat)和[安诺](../../character/Deity/Annro)进行修正，最终完善。
+在芙希缇位面中，最早由[洛](../../character/Deity/Luo.md)提出该理论，并在其后由[伊德泽拉](../../character/Deity/Idzelat.md)和[安诺](../../character/Deity/Annro.md)进行修正，最终完善。
 
 ### 简介
 
