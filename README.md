@@ -12,7 +12,7 @@
 
 鉴于[方便](https://www.nissinfoods.com.cn/product/prolist/4)[版本管理](https://git-scm.com/book/zh/v2)和与我的好[厚米](https://zh.moegirl.org.cn/伪百合#里百合)分享我的[想法](https://zh.wikipedia.org/wiki/垃圾回收_(計算機科學))，我将其[开放](https://opensource.org)到[超过两亿人正在使用的蔷薇交友平台](https://github.com)。当然也欢迎各位来到本[仓库](https://git-scm.com/book/zh/v2/Git-基础-获取-Git-仓库)的[大佬](https://github.com/dashboard)看看我的东西。
 
-欢迎提出[议题](https://github.com/Vestige00012/Incollapsed_Planerule/issues)或者[拉取请求](https://github.com/Vestige00012/Incollapsed_Planerule/pulls)，哪怕你并不知道这能做什么。
+欢迎提出[议题](https://github.com/Vestige00012/Incollapsed-Planerule/issues)或者[拉取请求](https://github.com/Vestige00012/Incollapsed-Planerule/pulls)，哪怕你并不知道这能做什么。
 
 > 这个嘛，比如说你可以分享自己的 [OC](https://zh.moegirl.org.cn/原创角色) 之类的，或者对设定提出自己的见解乃至你有什么想写的，都可以说出来 \
 但其实你随便写点什么我都会很高兴的[喵](https://klbq.idreamsky.com) qwq
@@ -21,11 +21,11 @@
 
 [仓库](https://github.com/new)里埋了很多[莫名其妙](https://www.中国原神大学.com)的小[彩蛋](https://zh.wikipedia.org/wiki/復活節)，你感兴趣的话可以找一找（[^5]
 
-另外注意到[经纪人。妈的](AGENTS.md)并不是真的拿给你的[特工](https://openclaw.ai)用的（也因此没有放在[根目录](https://wiki.archlinux.org/title/Root_directory)）。
+另外注意到[经纪人。妈的](docs/AGENTS.md)并不是真的拿给你的[特工](https://openclaw.ai)用的（也因此没有放在[根目录](https://wiki.archlinux.org/title/Root_directory)）。
 
 > [提示词](https://en.wikipedia.org/wiki/Command_Prompt_(Windows))来自知名[溜溜梅](https://en.wikipedia.org/wiki/LLM)之[生成式预训练转换器](https://openai.com)。同时我们也提供[大肥鱼](https://www.deepseek.com)版本[^6]和[哈基米](https://gemini.google.com)版本以供选用
 
-本[读我。妈的](README.md)会时常修订，以[进行](https://zh.wikipedia.org/wiki/进行体)一个[与时俱进](https://www.people.com.cn)的[现代](https://www.mcmod.cn/class/3472.html)化[修改](https://zh.wikipedia.org/wiki/遊戲模組)。
+本[读我。妈的](https://github.com/pashippercode/README.MaDe)会时常修订，以[进行](https://zh.wikipedia.org/wiki/进行体)一个[与时俱进](https://www.people.com.cn)的[现代](https://www.mcmod.cn/class/3472.html)化[修改](https://zh.wikipedia.org/wiki/遊戲模組)。
 
 ## License
 
@@ -39,7 +39,7 @@
 
 - [x] 感谢 byxsstyyz 为本人提供[写作建议](https://hmoegirl.com/援助交际)与[精神支持](https://hmoegirl.com/语言羞辱)
 - [ ] 感谢 FireFly 与本人进行了长达 14 年的长期[言语对战](https://cjjc.weblio.jp/content/串)
-- [x] 感谢 Hajimini 与 一只爱算法的猫[^7] 为[克劳德。妈的](CLAUDE.md)提供如此肥美的歌词
+- [x] 感谢 Hajimini 与 一只爱算法的猫[^7] 为[克劳德。妈的](docs/CLAUDE.md)提供如此肥美的歌词
 - [ ] 感谢 cubk，本人可能受到了来自他的一点影响
 - [x] 感谢我的[群友们](https://pighub.top)陪我水群
 
